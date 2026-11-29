@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عزم - تنبيه تركيز</title>
+  <style>
+    body {
+      margin: 0; font-family: system-ui, -apple-system, sans-serif;
+      background: #0f0b1a; color: #f3f0ff;
+      display: flex; align-items: center; justify-content: center;
+      min-height: 100vh; padding: 16px; box-sizing: border-box;
+    }
+    .card {
+      background: #1a132b; border: 1px solid #3b2a66; border-radius: 16px;
+      max-width: 480px; width: 100%; padding: 28px; text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; color: #c4b5fd; }
+    .url { font-size: 13px; color: #9ca3af; word-break: break-all; margin-bottom: 18px; }
+    textarea {
+      width: 100%; min-height: 80px; border-radius: 10px; border: 1px solid #4c3575;
+      background: #120d20; color: #fff; padding: 12px; font-size: 14px;
+      box-sizing: border-box; resize: vertical;
+    }
+    .actions { display: flex; gap: 10px; margin-top: 16px; }
+    button {
+      flex: 1; padding: 12px; border-radius: 10px; border: none;
+      font-size: 15px; font-weight: 600; cursor: pointer;
+    }
+    .btn-back { background: #6d28d9; color: #fff; }
+    .btn-justify { background: #2d2147; color: #e9d5ff; border: 1px solid #4c3575; }
+    .msg { margin-top: 14px; font-size: 14px; color: #fbbf24; min-height: 20px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>توقّف لحظة!</h1>
+    <p>رصد <strong>عزم</strong> محاولة فتح موقع قد يشتّت تركيزك.</p>
+    <div class="url" id="targetUrl"></div>
+
+    <textarea id="reason" placeholder="إذا كان دخولك لهذا الموقع لأجل الدراسة، اكتب تبريرك هنا..."></textarea>
+
+    <div class="actions">
+      <button class="btn-back" id="backBtn">العودة للدراسة</button>
+      <button class="btn-justify" id="justifyBtn">إرسال التبرير</button>
+    </div>
+    <div class="msg" id="statusMsg"></div>
+  </div>
+<script src="intercept.js"></script>
+</body>
+</html>
